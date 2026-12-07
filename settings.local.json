@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(ln -sf favicon.ico /youtudownloader/favicon.ico)"
-    ]
-  }
-}
