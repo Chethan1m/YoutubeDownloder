@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ytDown - YouTube Video Downloader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ytDown</h1>
+            <p>Download YouTube videos in 4K, HD, and all quality formats</p>
+        </header>
+
+        <main>
+            <form id="download-form" class="video-form">
+                <div class="input-group">
+                    <input type="url" id="video-url" name="url" placeholder="Paste YouTube URL here..." required>
+                    <button type="submit" id="download-btn">Download</button>
+                </div>
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing video...</p>
+                </div>
+            </form>
+
+            <div id="quality-section" class="quality-section hidden">
+                <h2>Available Qualities</h2>
+                <div id="video-info" class="video-info">
+                    <img id="video-thumbnail" src="" alt="Thumbnail">
+                    <div class="video-details">
+                        <h3 id="video-title"></h3>
+                        <p class="video-author"></p>
+                    </div>
+                </div>
+                <div id="quality-list" class="quality-list">
+                </div>
+                <button id="cancel-btn" class="cancel-btn">Cancel</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>ytDown - YouTube Video Downloader | All rights reserved</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
